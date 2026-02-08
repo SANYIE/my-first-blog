@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+    <h1>This is the register page.</h1>
+
+    <div class="main-form">
+
+            <!-- <div class="div1">
+                <h1>register here</h1>
+            </div> -->
+
+            <div class="div2">
+
+                <form action="#" method='post'>
+            
+                {% csrf_token %}
+                {{form.as_p}}
+
+            
+                
+
+                <button type='submit'>submit</button> 
+            </form>
+
+        </div>
+
+        
+
+    </div>
+
+    
+
+    <!-- <div class='row m-3 main-form flex justify-content-center align-items-center'>
+
+           
+            <form class="row g-3 border border-danger m-2 p-4 rounded w-75" method='post'>
+                {% csrf_token %}
+                <div class="col-md-6">
+                    <label for="inputEmail4" class="form-label">First name</label>
+                    {{form.first_name}}
+                </div>
+                <div class="col-md-6">
+                    <label for="inputPassword4" class="form-label">Last name</label>
+                     {{form.last_name}}
+                </div>
+                <div class="col-12">
+                    <label for="inputAddress" class="form-label">Username</label>
+                     {{form.username}}
+                    
+                </div>
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Email</label>
+                     {{form.email}}
+                </div>
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Password</label>
+                     {{form.password1}}
+                </div>
+                <div class="col-12">
+                    <label for="inputAddress2" class="form-label">Confirm password</label>
+                     {{form.password2}}
+                </div>
+                
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary">Sign in</button>
+                </div>
+            </form>
+
+        </div>  -->
+    
+
+{% endblock content %}

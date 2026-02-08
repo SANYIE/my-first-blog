@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+<form action="#" method='post'>
+    {% csrf_token %}
+    {{form.as_p}}
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A voluptates ut unde soluta nisi optio iure quos amet praesentium hic, velit explicabo voluptate debitis nostrum minima dolorem nulla vel voluptatem!</p>
+    <button class='btn'>Add</button>
+</form>
+
+{% endblock content %}

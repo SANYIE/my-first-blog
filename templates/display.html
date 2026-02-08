@@ -1,0 +1,30 @@
+ {% extends "base.html" %}
+
+{% block content %}
+
+    
+<h1>This is my blog.</h1>
+
+{% for text in todo_info  %}
+
+{% comment %} <article>
+    <time datetime="#">Jan. 10, 2026, 11:27 a.m.</time>
+    <h2><a href="#">This is my first post.</a></h2>
+    <p>Lorem ipsum dolor sit amet.</p>
+</article> {% endcomment %}
+
+{% endfor %}
+{% for text in todo_info %}
+
+    <h2>{{text.author}}</h2>
+    <br>
+    <h2>{{text.tittle}}</h2>
+    <br>
+    <p>{{text.text}}</p>
+    <br>
+    <li>{{text.created_date}}</li>
+
+{% endfor %}
+
+
+{% endblock content %} 
